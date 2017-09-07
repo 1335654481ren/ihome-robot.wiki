@@ -1,2 +1,4 @@
 Welcome to the ihome-robot wiki!
 arm 人脸检测库：https://github.com/OAID/YSQfastfd
+远形时空 SDK，
+http://git.oschina.net/xiang_gao/ygz-stereo-inertial
